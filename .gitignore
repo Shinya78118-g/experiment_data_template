@@ -1,0 +1,116 @@
+# =============================
+# 一般Python開発関連
+# =============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# 環境・設定ファイル
+.env
+.venv/
+venv/
+env/
+myenv/
+ENV/
+*.lock
+*.log
+*.bak
+
+# =============================
+# エディタ・IDE関連
+# =============================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =============================
+# Jupyter Notebook
+# =============================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# =============================
+# 実験データ・出力関連
+# =============================
+
+# CSV, Excel, JSON, pickleなどの実験出力データ
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+*.pkl
+*.pickle
+*.npz
+*.npy
+
+# 画像・動画出力（姿勢推定結果や可視化）
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.mp4
+*.avi
+*.mov
+
+# MatplotlibやSeabornなどのグラフキャッシュ
+*.svg
+*.pdf
+
+# =============================
+# 実験ログ・中間生成物
+# =============================
+logs/
+log/
+*.log
+output/
+outputs/
+result/
+results/
+temp/
+tmp/
+cache/
+runs/
+experiments/
+checkpoints/
+weights/
+models/
+*.ckpt
+*.h5
+*.pt
+*.pth
+
+# =============================
+# データベースや一時ファイル
+# =============================
+*.db
+*.sqlite3
+*.sqlite
+*.db-journal
+
+# =============================
+# OS固有
+# =============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# =============================
+# OneDriveやクラウド同期系
+# =============================
+~$*
+*.tmp
+*.lnk
+*.stackdump
+*.bak
+*.old
+*.swp
+~*.tmp
+~*.bak
+*.icloud
+*.sync
